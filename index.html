@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>邓凯文 | 个人简历</title>
+<meta name="description" content="邓凯文 — 南方科技大学 统计与数据科学系 数据科学与大数据技术（本科）个人简历">
+<style>
+  :root{
+    --navy:#0B2A4A;
+    --blue:#2B6CB0;
+    --text:#2A3A50;
+    --muted:#5B6B82;
+    --line:#E2E8F0;
+    --bg:#EEF2F7;
+    --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+    font-size:15px;
+    line-height:1.75;
+  }
+  .page{
+    max-width:920px;
+    margin:36px auto;
+    background:var(--card);
+    border-radius:10px;
+    box-shadow:0 6px 30px rgba(11,42,74,.08);
+    padding:48px 56px 40px;
+  }
+  /* 头部 */
+  header{
+    border-bottom:2px solid var(--navy);
+    padding-bottom:22px;
+    margin-bottom:8px;
+  }
+  h1{
+    margin:0 0 6px;
+    font-size:34px;
+    letter-spacing:.12em;
+    color:var(--navy);
+    font-weight:700;
+  }
+  .subtitle{
+    margin:0 0 14px;
+    color:var(--blue);
+    font-weight:600;
+    font-size:15px;
+  }
+  .contact{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 22px;
+    font-size:13.5px;
+    color:var(--muted);
+  }
+  .contact a{
+    color:var(--muted);
+    text-decoration:none;
+    border-bottom:1px dotted #B8C6D8;
+  }
+  .contact a:hover{color:var(--blue);border-color:var(--blue);}
+  /* 章节 */
+  section{margin-top:30px;}
+  h2{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:0 0 14px;
+    font-size:18px;
+    color:var(--navy);
+    font-weight:700;
+    letter-spacing:.02em;
+  }
+  h2::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:linear-gradient(to right,var(--line),transparent);
+  }
+  /* 教育 */
+  .edu-head{
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    flex-wrap:wrap;
+    font-weight:700;
+    color:var(--navy);
+    margin-bottom:4px;
+  }
+  .edu-head .date{font-weight:500;color:var(--muted);font-size:13.5px;}
+  ul{
+    margin:0;
+    padding:0;
+    list-style:none;
+  }
+  li{
+    position:relative;
+    padding-left:16px;
+    margin:5px 0;
+  }
+  li::before{
+    content:"";
+    position:absolute;
+    left:2px;
+    top:.68em;
+    width:5px;
+    height:5px;
+    border-radius:50%;
+    background:var(--blue);
+  }
+  .label{font-weight:700;color:var(--navy);}
+  .gpa{font-weight:700;color:var(--navy);}
+  /* 项目 */
+  .project{
+    border:1px solid var(--line);
+    border-left:4px solid var(--blue);
+    border-radius:6px;
+    padding:14px 18px 12px;
+    margin-bottom:14px;
+    background:#FBFDFF;
+  }
+  .project-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:4px;
+  }
+  .project-title{
+    font-weight:700;
+    color:var(--navy);
+    font-size:15.5px;
+  }
+  .tag{
+    font-size:12px;
+    color:var(--blue);
+    background:#EAF2FC;
+    border:1px solid #D3E3F7;
+    border-radius:999px;
+    padding:1px 10px;
+    white-space:nowrap;
+  }
+  .project li{margin:4px 0;font-size:14px;}
+  /* 荣誉 */
+  .honor-row{
+    display:flex;
+    gap:10px;
+    align-items:baseline;
+    padding:6px 0;
+    border-bottom:1px dashed var(--line);
+  }
+  .honor-row:last-child{border-bottom:none;}
+  .honor-label{
+    flex:0 0 88px;
+    font-weight:700;
+    color:var(--navy);
+  }
+  .honor-content{flex:1;font-size:14px;}
+  .sep{color:#C3CEDD;margin:0 8px;}
+  /* 技能 */
+  .skill-row{margin:6px 0;display:flex;gap:10px;align-items:baseline;}
+  .skill-label{flex:0 0 96px;font-weight:700;color:var(--navy);}
+  .skill-content{flex:1;font-size:14px;}
+  footer{
+    margin-top:34px;
+    padding-top:14px;
+    border-top:1px solid var(--line);
+    font-size:12.5px;
+    color:#8A9AB0;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:6px;
+  }
+  @media (max-width:680px){
+    .page{margin:0;border-radius:0;padding:28px 20px 24px;box-shadow:none;}
+    h1{font-size:28px;}
+    .honor-row{flex-direction:column;gap:2px;}
+    .honor-label{flex:none;}
+    .skill-row{flex-direction:column;gap:2px;}
+    .skill-label{flex:none;}
+  }
+  @media print{
+    body{background:#fff;}
+    .page{margin:0;box-shadow:none;max-width:none;padding:0;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>邓 凯 文</h1>
+    <p class="subtitle">南方科技大学 · 统计与数据科学系 · 数据科学与大数据技术（本科）</p>
+    <div class="contact">
+      <span><a href="mailto:12312401@mail.sustech.edu.cn">12312401@mail.sustech.edu.cn</a></span>
+      <span><a href="tel:+8615574645875">155-7464-5875</a></span>
+      <span><a href="https://github.com/TheFifthConstant" target="_blank" rel="noopener">github.com/TheFifthConstant</a></span>
+      <span><a href="https://thefifthconstant.me" target="_blank" rel="noopener">thefifthconstant.me</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>教育背景</h2>
+    <div class="edu-head">
+      <span>南方科技大学　理学院　统计与数据科学系　数据科学与大数据技术</span>
+      <span class="date">2023.08 – 2027.06（预计）</span>
+    </div>
+    <ul>
+      <li><span class="gpa">GPA 3.69 / 4.00（排名 42/74）｜加权平均 88.25 / 100</span></li>
+      <li><span class="label">英语：</span>CET-4 556 / CET-6 500，可熟练阅读英文论文并进行英文汇报</li>
+      <li><span class="label">核心课程：</span>数学建模 97（A+）、常微分方程 95（A）、大语言模型的原理与应用 93（A）、数理统计 91、运筹与优化 91、时间序列分析 91（A-）、数据结构与算法分析 90（A-）</li>
+      <li><span class="label">数学基础：</span>数学分析、概率论、优化理论、信息论；另修分布式存储与并行计算、机器学习</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>科研与项目经历</h2>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-title">DeepClaw｜具备证据链追踪能力的科研 Agent 流水线（独立开发）</span>
+        <span class="tag">个人项目</span>
+      </div>
+      <ul>
+        <li><span class="label">定位：</span>面向大模型「答案归属」问题，把可验证性做成生成流程里的强制约束而非事后评测。每条文献结论强制绑定 [EV-xxx] 编号并逐字回溯原文；无法由文献验证的内容强制标注 MATERIAL GAP，禁止模型以训练记忆静默填充。</li>
+        <li><span class="label">流水线：</span>基于 OpenClaw 框架实现 S1–S9 九阶段自动化（检索 → 筛选 → 精读 → 综述 → 研究规划 → 报告 → 引用审计 → 双流评审 → 开题 PPT），脚本化验收门衔接，断点可跨会话恢复。</li>
+        <li><span class="label">五层引用审计（S7 强制门）：</span>冲突检测 / 覆盖率 ≥ 80% / 忠实度三级标注（faithful–drifted–unsupported）/ 句–原文匹配 / 假设三色核查；整体忠实率 ≥ 90% 方可通过，错误句永久留档。双流评审（S8）：4 位标准评审 + Devil's Advocate。工程上 8 个以上门控脚本仅依赖 Python 3.9 标准库，零第三方依赖。</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-title">陨石图像自动分类与可解释性分析（深度学习）</span>
+        <span class="tag">个人项目</span>
+      </div>
+      <ul>
+        <li><span class="label">方法：</span>ImageNet 预训练 + 迁移学习，对比 ResNet-50 与 EfficientNet-B3，分阶段解冻卷积层并做超参搜索；针对类别不平衡采用加权交叉熵 + 少数类过采样，以 F1 为主要指标。结果：EfficientNet-B3 的 Top-1 精度较 ResNet-50 高约 3 个百分点，参数量由 25.6M 降至 12.0M（约 −53%）。</li>
+        <li><span class="label">发现：</span>Grad-CAM 热力图显示高响应区域稳定落在照片中的标尺而非陨石本体，遮挡标尺后模型置信度显著下降，据此判定存在捷径学习（shortcut learning）——「算得准」不等于「可信」。</li>
+        <li><span class="label">技术栈：</span>PyTorch / torchvision、Grad-CAM、混淆矩阵分析。</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-title">智能剪刀｜基于图割的交互式图像分割系统（Java 实现）</span>
+        <span class="tag">课程项目</span>
+      </div>
+      <ul>
+        <li><span class="label">方法：</span>复现 Mortensen &amp; Barrett（SIGGRAPH 1995）智能剪刀——图像建模为 8 邻域加权有向图，以局部代价函数（拉普拉斯过零点 0.43 / 梯度方向 0.43 / 梯度幅值 0.14）赋边权，Dijkstra 最短路径求边界。</li>
+        <li><span class="label">优化：</span>以 Dial 桶排序替代优先队列，最短路径复杂度由 O(E + V·logV) 降至 O(W + E)；并实现路径冷却（稳定路径自动固化，减少重复点击）、光标吸附、右键撤回、多路径分段、自动闭合轮廓导出透明 PNG。</li>
+        <li><span class="label">实验：</span>对照发现多特征代价函数与单一梯度幅值分割效果接近但更慢，工程上据此取舍单特征以换取实时性。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>荣誉与社会活动</h2>
+    <div class="honor-row">
+      <span class="honor-label">竞赛获奖</span>
+      <span class="honor-content">2024　广东省大学生数学建模竞赛　三等奖<span class="sep">|</span>2026　第十八届全国大学生数学竞赛　广东赛区　二等奖</span>
+    </div>
+    <div class="honor-row">
+      <span class="honor-label">荣誉</span>
+      <span class="honor-content">2024　南方科技大学「德育之星」</span>
+    </div>
+    <div class="honor-row">
+      <span class="honor-label">奖助学金</span>
+      <span class="honor-content">2025　国家励志奖学金<span class="sep">|</span>2026　国家励志奖学金<span class="sep">|</span>2026　优秀学生奖学金　三等奖</span>
+    </div>
+    <div class="honor-row">
+      <span class="honor-label">志愿服务</span>
+      <span class="honor-content">2026　泛华统计协会（ICSA）中国会议　志愿者<span class="sep">|</span>2024　第五届统计与数据科学国际前沿论坛　志愿者</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>技能与研究方向</h2>
+    <div class="skill-row">
+      <span class="skill-label">编程与工具</span>
+      <span class="skill-content">Python、Java、Rust、C；PyTorch、TensorFlow；Git、Linux / Windows</span>
+    </div>
+    <div class="skill-row">
+      <span class="skill-label">研究方向</span>
+      <span class="skill-content">大模型可信性（答案归属 / 幻觉检测 / 安全）、可解释性（Grad-CAM）、检索增强生成（RAG）、图算法</span>
+    </div>
+  </section>
+
+  <footer>
+    <span>邓凯文 · 南方科技大学 统计与数据科学系</span>
+    <span>更新于 2026.12</span>
+  </footer>
+
+</div>
+</body>
+</html>
