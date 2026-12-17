@@ -226,13 +226,14 @@
 
     <div class="project">
       <div class="project-head">
-        <span class="project-title">DeepClaw｜具备证据链追踪能力的科研 Agent 流水线（独立开发）</span>
-        <span class="tag">个人项目</span>
+        <span class="project-title">DeepClaw｜具备证据链追踪能力的科研 Agent 流水线</span>
+        <span class="tag">团队项目 · 3 人</span>
       </div>
       <ul>
+        <li><span class="label">职责：</span>负责 Skill 撰写（研究工作流规格与验收标准）、边界案例（edge case）寻找、第一版 Web 界面设计（Next.js 工作台：证据库 / 轨迹 / 报告预览）。</li>
         <li><span class="label">定位：</span>面向大模型「答案归属」问题，把可验证性做成生成流程里的强制约束而非事后评测。每条文献结论强制绑定 [EV-xxx] 编号并逐字回溯原文；无法由文献验证的内容强制标注 MATERIAL GAP，禁止模型以训练记忆静默填充。</li>
-        <li><span class="label">流水线：</span>基于 OpenClaw 框架实现 S1–S9 九阶段自动化（检索 → 筛选 → 精读 → 综述 → 研究规划 → 报告 → 引用审计 → 双流评审 → 开题 PPT），脚本化验收门衔接，断点可跨会话恢复。</li>
-        <li><span class="label">五层引用审计（S7 强制门）：</span>冲突检测 / 覆盖率 ≥ 80% / 忠实度三级标注（faithful–drifted–unsupported）/ 句–原文匹配 / 假设三色核查；整体忠实率 ≥ 90% 方可通过，错误句永久留档。双流评审（S8）：4 位标准评审 + Devil's Advocate。工程上 8 个以上门控脚本仅依赖 Python 3.9 标准库，零第三方依赖。</li>
+        <li><span class="label">流水线：</span>基于 OpenClaw 框架实现 S1–S9 九阶段自动化（检索 → 筛选 → 精读 → 综述 → 研究规划 → 报告 → 引用审计 → 双流评审 → 开题 PPT），脚本化验收门衔接，断点可跨会话恢复。11 个工作流 Skill 可被 OpenClaw 原生发现并发布到 ClawHub；集成 Semantic Scholar / math / Wolfram MCP 与 arXiv 检索。</li>
+        <li><span class="label">五层引用审计（S7 强制门）：</span>冲突检测 / 覆盖率 ≥ 80% / 忠实度三级标注（faithful–drifted–unsupported）/ 句–原文匹配 / 假设三色核查；整体忠实率 ≥ 90% 方可通过，错误句永久留档。双流评审（S8）：4 位标准评审 + Devil's Advocate。工程上 8 个以上门控脚本仅依赖 Python 3.9 标准库，零第三方依赖。5 篇论文对照试点：证据协议漂移/无依据率 4.2%，普通 LLM 通读为 10.1%。</li>
       </ul>
     </div>
 
